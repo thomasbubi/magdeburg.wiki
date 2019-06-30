@@ -3,3 +3,6 @@
 * Book _Der Breite Weg - ein verlorenes Stadtbild_ (Guido Skirlo et al.) ("The Breite Weg - a lost townscape") | Download [part 1](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,37.13575.1.PDF) - [part 2](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,37.13576.1.PDF) - [part 3](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,37.13578.1.PDF)
 * city plane 1632/1829/pre 1945 [download](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,698.4883.1.PDF)
 * Book _Das Magdeburger Häuserbuch (book of Magdeburg's houses)_ (Klaus Kramer et a.) | download [part 1](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,698.4882.1.PDF) - [part 2](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,698.4883.1.PDF)
+
+## Interesting printed books
+* Magdeburg, so wie es war (Magdeburg how it was) (Ingelore Buchholz) - ISBN-10: 3-7700-0958-4 (available in library of the Otto-von-Guericke University Magdeburg)
