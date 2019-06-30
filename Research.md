@@ -6,4 +6,5 @@
 
 ## Helpful printed books
 * Magdeburg, so wie es war (Magdeburg how it was) (Ingelore Buchholz) - ISBN-10: 3-7700-0958-4 (available in library of the Otto-von-Guericke University Magdeburg)
-* Das Knattergebirge (The "Knattergebirge", a very dense builded area between [Johanniskirche](https://de.wikipedia.org/wiki/St.-Johannis-Kirche_(Magdeburg)) and [Lukasklause](https://de.wikipedia.org/wiki/Lukasklause)
+* Das Knattergebirge (The "Knattergebirge", a very dense builded area between [Johanniskirche](https://de.wikipedia.org/wiki/St.-Johannis-Kirche_(Magdeburg)) and [Lukasklause](https://de.wikipedia.org/wiki/Lukasklause)) (Nadja Gröschner) - ISBN-13: 978-3-942609-00-5
+* 
