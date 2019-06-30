@@ -1,4 +1,5 @@
 ## Important links
+* [Zeitreisen Magdeburg](https://zeitreisen-magdeburg.de/) (personal webpage created by Sascha Eicke)
 * download section of [Magdeburg's town planning office ("Stadtplanungsamt")](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?ModID=9&object=tx%7C37.6876.1&FID=37.99.1&NavID=37.434&La=1)`
 * Book _Der Breite Weg - ein verlorenes Stadtbild_ (Guido Skirlo et al.) ("The Breite Weg - a lost townscape") | Download [part 1](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,37.13575.1.PDF) - [part 2](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,37.13576.1.PDF) - [part 3](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,37.13578.1.PDF)
 * city plane 1632/1829/pre 1945 [download](https://www.magdeburg.de/Start/B%C3%BCrger-Stadt/Leben-in-Magdeburg/Planen-Bauen-Wohnen/index.php?La=1&NavID=37.434&object=med,698.4883.1.PDF)
