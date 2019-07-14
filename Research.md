@@ -15,3 +15,4 @@
 * [Modeling and Texturing a Building in Blender](https://www.youtube.com/watch?v=3jJGBzAxXKo)
 * [TUTORIAL - How to create a Medieval Building using Blender and Substance Painter](https://www.youtube.com/watch?v=ZtSHqpIKkok)
 * [How to make a Georgian Environment in Blender 2.78](https://www.youtube.com/watch?v=-SHxkKDt6vU)
+* [Modeling a Stylized Building in Blender - Exercise Notes](https://www.youtube.com/watch?v=raPMCgrj5gI)
